@@ -5,12 +5,12 @@ SPLICE-q is a fast and user-friendly tool, implemented in Python 3, for quantifi
 ## SPLICE-q Manual
 (You can also use the Navigation Panel on the right side to switch between sections)
 * [Installation](https://github.com/vrmelo/SPLICE-q/blob/master/doc/annotation-Files.md)
-* [Quantifing Splicing Efficiency](https://github.com/vrmelo/SPLICE-q/blob/master/doc/quantifying-splicing-efficiency)
-    * [Annotation files](https://github.com/vrmelo/SPLICE-q/blob/master/doc/annotation-files)
-    * [Overlap of genomic elements](https://github.com/vrmelo/SPLICE-q/blob/master/doc/overlap-of-genomic-elements)
-    * [Reverse Intron Expression Ratio](https://github.com/vrmelo/SPLICE-q/blob/master/doc/reverse-intron-expression-ratio)
-    * [General User Options](https://github.com/vrmelo/SPLICE-q/blob/master/doc/general-user-options)
-* [Output](https://github.com/vrmelo/SPLICE-q/blob/master/doc/troubleshoot)
+* [Quantifing Splicing Efficiency](https://github.com/vrmelo/SPLICE-q/blob/master/doc/quantifying-splicing-efficiency.md)
+    * [Annotation files](https://github.com/vrmelo/SPLICE-q/blob/master/doc/annotation-files.md)
+    * [Overlap of genomic elements](https://github.com/vrmelo/SPLICE-q/blob/master/doc/overlap-of-genomic-elements.md)
+    * [Reverse Intron Expression Ratio](https://github.com/vrmelo/SPLICE-q/blob/master/doc/reverse-intron-expression-ratio.md)
+    * [General User Options](https://github.com/vrmelo/SPLICE-q/blob/master/doc/general-user-options.md)
+* [Output](https://github.com/vrmelo/SPLICE-q/blob/master/doc/troubleshoot.md)
 
 ## License
 SPLICE-q is freely available under a [GNU Public License (Version 2)](https://github.com/vrmelo/SPLICE-q/blob/master/LICENSE).
