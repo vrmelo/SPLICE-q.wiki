@@ -5,7 +5,7 @@ SPLICE-q is a fast and user-friendly tool, implemented in Python 3, for quantifi
 ## SPLICE-q Manual
 (You can also use the Navigation Panel on the right side to switch between sections)
 * [Installation](https://github.com/vrmelo/SPLICE-q/blob/master/doc/annotation-Files.md)
-* [Quantifing Splicing Efficiency](https://github.com/vrmelo/SPLICE-q/blob/master/doc/quantifing-splicing-efficiency)
+* [Quantifing Splicing Efficiency](https://github.com/vrmelo/SPLICE-q/blob/master/doc/quantifying-splicing-efficiency)
     * [Annotation files](https://github.com/vrmelo/SPLICE-q/blob/master/doc/annotation-files)
     * [Overlap of genomic elements](https://github.com/vrmelo/SPLICE-q/blob/master/doc/overlap-of-genomic-elements)
     * [Reverse Intron Expression Ratio](https://github.com/vrmelo/SPLICE-q/blob/master/doc/reverse-intron-expression-ratio)
