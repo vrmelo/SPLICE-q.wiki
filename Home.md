@@ -4,16 +4,16 @@ SPLICE-q is a fast and user-friendly tool, implemented in Python 3, for quantifi
 
 ## SPLICE-q Manual
 (You can also use the Navigation Panel on the right side to switch between sections)
-* [Installation](https://github.com/vrmelo/SPLICE-q/wiki/Installation)
-* [Quantifing Splicing Efficiency](https://github.com/vrmelo/SPLICE-q/wiki/Quantifing-Splicing-Efficiency)
-    * [Annotation files](https://github.com/vrmelo/SPLICE-q/wiki/Annotation-Files)
-    * [Overlap of genomic elements](https://github.com/vrmelo/SPLICE-q/wiki/Overlap-of-genomic-elements)
-    * [Reverse Intron Expression Ratio](https://github.com/vrmelo/SPLICE-q/wiki/Reverse-Intron-Expression-Ratio)
-    * [General User Options](https://github.com/vrmelo/SPLICE-q/wiki/General-User-Options)
-* [Output](https://github.com/vrmelo/SPLICE-q/wiki/Troubleshoot)
+* [Installation](https://github.com/vrmelo/SPLICE-q/doc/installation)
+* [Quantifing Splicing Efficiency](https://github.com/vrmelo/SPLICE-q/doc/quantifing-splicing-efficiency)
+    * [Annotation files](https://github.com/vrmelo/SPLICE-q/doc/annotation-files)
+    * [Overlap of genomic elements](https://github.com/vrmelo/SPLICE-q/doc/overlap-of-genomic-elements)
+    * [Reverse Intron Expression Ratio](https://github.com/vrmelo/SPLICE-q/doc/reverse-intron-expression-ratio)
+    * [General User Options](https://github.com/vrmelo/SPLICE-q/doc/general-user-options)
+* [Output](https://github.com/vrmelo/SPLICE-q/doc/troubleshoot)
 
 ## License
-SPLICE-q is freely available under a [GNU Public License (Version 2)](../LICENSE).
+SPLICE-q is freely available under a [GNU Public License (Version 2)](https://github.com/vrmelo/SPLICE-q/LICENSE).
 
 ## Citation
 TBA
