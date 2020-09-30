@@ -1,5 +1,5 @@
 ## SPLICE-q Manual
-- [Installation](https://github.com/vrmelo/SPLICE-q/blob/master/doc/installation.md)
+- [Installation](installation)
 - [Quantifing Splicing Efficiency](https://github.com/vrmelo/SPLICE-q/blob/master/doc/quantifing-Splicing-Efficiency.md)
     - [Annotation files](https://github.com/vrmelo/SPLICE-q/blob/master/doc/annotation-Files.md)
     - [Overlap of genomic elements](https://github.com/vrmelo/SPLICE-q/blob/master/doc/overlap-of-genomic-elements.md)
