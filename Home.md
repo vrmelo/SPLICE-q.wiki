@@ -16,7 +16,7 @@ SPLICE-q is a fast and user-friendly tool, implemented in Python 3, for quantifi
 SPLICE-q is freely available under a [GNU Public License (Version 2)](https://github.com/vrmelo/SPLICE-q/blob/master/LICENSE).
 
 ## Citation
-TBA
+V. R. Melo Costa, J. Pfeuffer, A. Louloupi, U. A. V Ørom, and R. M. Piro, “SPLICE-q: a Python tool for genome-wide quantification of splicing efficiency,” bioRxiv, p. 2020.10.12.318808, Oct. 2020.
 
 ---
 
